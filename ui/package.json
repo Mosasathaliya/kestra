@@ -40,7 +40,7 @@
         "el-table-infinite-scroll": "^3.0.7",
         "element-plus": "^2.10.4",
         "humanize-duration": "^3.33.0",
-        "js-yaml": "^4.1.0",
+        "js-yaml": "^4.1.1",
         "lodash": "^4.17.21",
         "mailchecker": "^6.0.17",
         "markdown-it": "^14.1.0",
